@@ -1,0 +1,6 @@
+{
+  "name": "Trade Analysis ",
+  "description": "An AI-powered trading analyst that provides brief, educational technical analysis on market situations. Enter a market phrase to receive an analysis on key levels, structure, and a sample trading setup for learning purposes.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
